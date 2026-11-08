@@ -45,6 +45,7 @@ Light, approachable branding
 - Contributions made
 - Campaign analytics
 - Account settings
+[Dribble](https://dribbble.com/shots/23849758-Finance-Dashboard-UI-Screen?utm_source=chatgpt.com)
 
 4. Investment marketplace (future)
 - Startup profiles
