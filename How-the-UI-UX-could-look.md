@@ -29,6 +29,7 @@ Light, approachable branding
 - Business startups
 - Categories and search
 - Clear Start a Campaign button
+[Subframe](https://www.subframe.com/tips/crowdfunding-website-design-examples?utm_source=chatgpt.com)
 
 2. Campaign detail page
 - Campaign cover image
@@ -36,6 +37,8 @@ Light, approachable branding
 - Story and updates
 - Supporter list
 - Contribution button
+![alt](img width="963" height="748" alt="Screenshot 2026-11-08 at 1 58 39 PM" src="https://github.com/user-attachments/assets/b5398cac-57a8-4ecb-b23d-0af86bd0087b")
+
 
 3. User dashboard
 - My campaigns
