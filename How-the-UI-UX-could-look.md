@@ -29,6 +29,7 @@ Light, approachable branding
 - Business startups
 - Categories and search
 - Clear Start a Campaign button
+
 [Subframe](https://www.subframe.com/tips/crowdfunding-website-design-examples?utm_source=chatgpt.com)
 
 2. Campaign detail page
@@ -45,6 +46,7 @@ Light, approachable branding
 - Contributions made
 - Campaign analytics
 - Account settings
+
 [Dribble](https://dribbble.com/shots/23849758-Finance-Dashboard-UI-Screen?utm_source=chatgpt.com)
 
 4. Investment marketplace (future)
@@ -54,6 +56,7 @@ Light, approachable branding
 - Investment terms and disclosures
 - Investor portfolio
 
+[Subframe](https://chatgpt.com/c/6af0a0ed-64fc-83ea-93cf-65fd8f1ac5be)
 ------------------------------------------------
  LOGO       Discover  Categories  How It Works
                               Log In  Get Started
