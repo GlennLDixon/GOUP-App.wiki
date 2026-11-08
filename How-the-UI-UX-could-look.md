@@ -55,6 +55,7 @@ Light, approachable branding
 - Funding opportunities
 - Investment terms and disclosures
 - Investor portfolio
+
 [Subframe](https://chatgpt.com/c/6af0a0ed-64fc-83ea-93cf-65fd8f1ac5be)
 
 ------------------------------------------------
