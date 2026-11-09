@@ -58,10 +58,20 @@ Light, approachable branding
 
 [Subframe](https://chatgpt.com/c/6af0a0ed-64fc-83ea-93cf-65fd8f1ac5be)
 
-------------------------------------------------
+4. One thing I'd prioritize: user experience
+I would make the platform extremely easy to understand.
+
+Someone should be able to:
+1. Visit the homepage.
+2. Find a campaign.
+3. Understand what the money is being raised for.
+4. Contribute in just a few steps.
+Likewise, creating a campaign shouldn't feel like completing a complicated business application.
+
+
  LOGO       Discover  Categories  How It Works
                               Log In  Get Started
-------------------------------------------------
+
 
         Fund what's next.
    Support people, ideas, and businesses
@@ -69,21 +79,20 @@ Light, approachable branding
 
        [ Explore Projects ] [ Start a Campaign ]
 
-------------------------------------------------
-              FEATURED CAMPAIGNS
-------------------------------------------------
 
- [ Campaign 1 ]  [ Campaign 2 ]  [ Campaign 3 ]
+              FEATURED CAMPAIGNS
+
+
+  Campaign 1    Campaign 2   Campaign 3
 
   $4,500 raised   $8,200 raised   $1,200 raised
   75% funded      82% funded      24% funded
 
-------------------------------------------------
+
               EXPLORE CATEGORIES
-------------------------------------------------
+
   Personal   Business   Technology   Community
 
-------------------------------------------------
+
           GREAT IDEAS START HERE.
              Start Your Campaign
-------------------------------------------------
